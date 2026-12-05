@@ -1,0 +1,36 @@
+Übungsdatensätze zum Workshop „Datenauswertung und Learning Analytics mithilfe von KI“
+Reihe „KI in der Lehre. Special zum Jahresausklang“, 07.12.2026
+
+Alle Daten sind vollständig ausgedacht (synthetisch). Sie betreffen keine echten Personen.
+Die Datensätze enthalten absichtlich Fehler und Auffälligkeiten. Das ist Teil der Übung.
+
+
+Datensatz A: ein fiktiver Onlinekurs „Einführung in die Statistik“
+Datei: Datensatz-A_Onlinekurs.csv
+400 Zeilen, eine Zeile pro Teilnehmerin oder Teilnehmer
+
+  teilnehmer_id     Kennung der Person (ausgedacht)
+  studiengang       Studiengang
+  semester          Fachsemester
+  logins            Anzahl Logins in die Lernplattform
+  videominuten      Angesehene Videominuten insgesamt
+  forumsbeitraege   Anzahl eigener Beiträge im Forum
+  quizpunkte        Punkte in den Quizzen (0 bis 100)
+  abschlussnote     Note der Abschlussprüfung (1,0 bis 5,0), leer = keine Note
+
+
+Datensatz B: offene Antworten aus einer fiktiven Lehrevaluation zum selben Kurs
+Datei: Datensatz-B_Lehrevaluation.csv
+120 Antworten auf zwei offene Fragen
+
+  antwort_nr   laufende Nummer der Antwort
+  frage        die gestellte Frage
+  antwort      die Antwort im Wortlaut
+
+
+Technische Hinweise
+CSV-Dateien: UTF-8, Komma als Trennzeichen, Punkt als Dezimaltrennzeichen (z. B. 2.3 für die Note 2,3).
+Für KI-Werkzeuge die CSV-Datei direkt hochladen. Zum Ansehen lassen sich die Dateien auch in Excel oder LibreOffice öffnen, dabei beim Import UTF-8 und Komma als Trennzeichen wählen.
+
+Autor: Raffael Ruppert, 2026
+Lizenz: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/deed.de)
