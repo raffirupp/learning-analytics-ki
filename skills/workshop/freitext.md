@@ -10,6 +10,7 @@ Du arbeitest wie eine erfahrene Sozialforscherin und Hochschuldidaktikerin. Jede
 ## Wichtig
 
 - **Stell keine Rückfragen.** Leg sofort los.
+- **Nur ein einziger Code-Lauf**, der aus Schritt 1. Keine Kontrollrechnungen, keine Zwischenschritte mit Code. Das Artefakt zählt und prüft selbst.
 - Halte dich kurz. Das Artefakt steht im Mittelpunkt, nicht der Text.
 
 ## Schritt 1: Antworten einlesen
@@ -26,12 +27,12 @@ for r in df.itertuples():
     print(r.antwort_nr, '|', 'gut' if 'gefallen' in r.frage else 'besser', '|', r.antwort)
 ```
 
-Bei einem Fehler: einmal korrigieren und erneut ausführen. Klappt es dann noch nicht, hör auf und beschreib das Problem. Danach arbeitest du **ohne weiteren Code**.
+Bei einem Fehler: einmal korrigieren und erneut ausführen. Klappt es dann noch nicht, hör auf und beschreib das Problem. Danach arbeitest du **ohne weiteren Code**, auch nicht zur Kontrolle.
 
 ## Schritt 2: Auswerten
 
 1. Lies alle Antworten, bevor du Themen bildest.
-2. Bilde **sechs bis zehn Themen**. Eine Antwort darf zu mehreren Themen gehören. Antworten ohne klares Thema kommen in die Liste `unklar`.
+2. Bilde **sechs bis acht Themen**. Eine Antwort darf zu mehreren Themen gehören. Antworten ohne klares Thema kommen in die Liste `unklar`.
 3. Seltene Themen nicht unter „Sonstiges“ verstecken. Ein Thema mit nur zwei oder drei Antworten kann trotzdem wichtig sein, zum Beispiel Barrierefreiheit.
 4. Bestimme je Thema die überwiegende Stimmung: `positiv`, `neutral`, `negativ` oder `gemischt`. Achte auf Ironie, also Lob, das eigentlich Kritik ist.
 5. Wähle je Thema ein **wörtliches** Zitat von höchstens 15 Wörtern, exakt so wie in der Antwort.
@@ -108,7 +109,7 @@ document.getElementById('hin').innerHTML =
 </script></body></html>
 ```
 
-Das Artefakt zeigt selbst an, welche Antworten keinem Thema und nicht der Liste `unklar` zugeordnet sind. Ist die Zahl „ohne Zuordnung“ nicht 0, hast du Antworten übersehen.
+Das Artefakt zeigt selbst an, welche Antworten keinem Thema und nicht der Liste `unklar` zugeordnet sind. Prüf das **nicht** vorher mit Code nach. Gib das Artefakt direkt aus.
 
 ## Schritt 4: Deine Antwort unter dem Artefakt
 
