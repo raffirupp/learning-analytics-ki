@@ -31,7 +31,7 @@ Der Grundgedanke: **Der Code rechnet, das Sprachmodell ordnet ein, der Mensch en
 
 ## `workshop/`: für die Beispieldatensätze
 
-Die Fassungen aus dem Workshop am 7.12.2026. Spaltennamen, gültige Bereiche und die Ausreißerregel stehen fest im Code, damit alle Gruppen dieselben Zahlen bekommen und die Läufe schnell sind. Ergebnisse erscheinen als HTML-Artefakt neben dem Chat (OpenWebUI, mit Code-Interpreter).
+Die Fassungen aus dem Workshop am 7.12.2026. Spaltennamen, gültige Bereiche und die Ausreißerregel stehen fest im Code, damit alle Gruppen dieselben Zahlen bekommen und die Läufe schnell sind. Ergebnisse erscheinen als HTML-Artefakt neben dem Chat (OpenWebUI, mit Code-Interpreter). `dashboard.md` rechnet dabei mit der Pearson-Korrelation; für eigene Auswertungen ist die Rangkorrelation in `allgemein/auswertung.md` die passendere Wahl, die Begründung steht dort.
 
 | Datei | Datensatz |
 |---|---|
